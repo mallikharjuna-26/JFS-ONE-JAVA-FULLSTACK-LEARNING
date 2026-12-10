@@ -1,0 +1,14 @@
+# Eclipse workspace
+.metadata/
+
+# Eclipse generated files
+*.class
+bin/
+
+# IDE files
+.idea/
+.vscode/
+
+# Build output
+target/
+build/
